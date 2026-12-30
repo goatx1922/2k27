@@ -1,0 +1,17 @@
+{
+  "name": "2K27 - Disciplina. Cultura. Saggezza.",
+  "short_name": "2K27",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111827",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "./icon_2027.png.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
